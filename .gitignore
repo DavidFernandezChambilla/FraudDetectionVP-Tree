@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Grandes archivos de datos
+data/cards_data.csv
+data/transactions_data.csv
+data/users_data.csv
+data/train_fraud_labels.json
+
+# Cache de procesamiento y modelos precalculados
+procesado/*.npy
+procesado/*.pkl
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
